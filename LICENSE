@@ -1,0 +1,113 @@
+BEINVENTORYSPACE — LICENCE PROPRIÉTAIRE
+Version 1.0 — 7 juillet 2026
+
+Copyright (c) 2026 Benjamin Ngoy.
+Tous droits réservés.
+
+IMPORTANT : VEUILLEZ LIRE ATTENTIVEMENT CETTE LICENCE AVANT D’UTILISER,
+DE COPIER, DE MODIFIER, DE DÉPLOYER OU DE DISTRIBUER CE LOGICIEL.
+
+1. OBJET
+
+La présente licence régit le code source, les fichiers, l’interface, la
+conception, la documentation, les bases de données, les éléments graphiques
+et toute autre composante du logiciel « Beinventoryspace » (ci-après le
+« Logiciel »).
+
+Le Logiciel est une œuvre propriétaire. Sa publication ou son stockage dans
+un dépôt GitHub, public ou privé, ne le transforme pas en logiciel libre ou
+open source et ne constitue pas une renonciation aux droits de son titulaire.
+
+2. TITULAIRE DES DROITS
+
+Tous les droits de propriété intellectuelle relatifs au Logiciel appartiennent
+à Benjamin Ngoy, sauf pour les composants tiers expressément identifiés et
+soumis à leurs propres licences.
+
+3. ABSENCE D’AUTORISATION IMPLICITE
+
+Aucun droit d’utilisation commerciale ou non commerciale n’est accordé par
+la simple consultation, le téléchargement, le clonage, la duplication ou
+l’accès au dépôt contenant le Logiciel.
+
+Toute autorisation doit être donnée préalablement et par écrit par le
+titulaire des droits.
+
+4. INTERDICTIONS
+
+Sans autorisation écrite préalable, il est notamment interdit de :
+
+- utiliser ou exploiter le Logiciel, en totalité ou en partie ;
+- copier, reproduire ou dupliquer le Logiciel ;
+- modifier, adapter, traduire ou créer une œuvre dérivée du Logiciel ;
+- publier, partager, transférer, distribuer ou sous-licencier le Logiciel ;
+- vendre, louer, commercialiser ou intégrer le Logiciel dans un autre produit ;
+- déployer, héberger ou mettre le Logiciel à la disposition de tiers ;
+- supprimer ou modifier les mentions de propriété, de copyright ou de licence ;
+- contourner les mécanismes de sécurité, d’authentification ou de licence ;
+- utiliser le nom, le logo ou l’identité visuelle de Beinventoryspace sans
+  autorisation.
+
+5. AUTORISATIONS ÉCRITES
+
+Le titulaire peut accorder une licence distincte à un client, collaborateur,
+prestataire ou partenaire. Cette autorisation doit préciser sa durée, son
+périmètre, le nombre d’utilisateurs ou d’installations, les droits accordés et,
+le cas échéant, les conditions financières.
+
+Une autorisation accordée à une personne ou à une organisation ne peut pas
+être transférée à un tiers sans accord écrit.
+
+6. CONTRIBUTIONS
+
+Aucune contribution, correction ou suggestion transmise au projet ne confère
+à son auteur un droit de propriété sur le Logiciel complet. Toute intégration
+d’une contribution doit faire l’objet de conditions écrites convenues avec le
+titulaire des droits.
+
+7. COMPOSANTS TIERS
+
+Les bibliothèques, frameworks, polices, images ou autres composants tiers
+éventuellement inclus dans le Logiciel restent soumis à leurs licences
+respectives. La présente licence ne remplace pas ces licences et n’accorde
+aucun droit supplémentaire sur ces composants.
+
+8. CONFIDENTIALITÉ ET DONNÉES
+
+Toute personne autorisée à accéder à une version non publique du Logiciel doit
+protéger le code source, les identifiants, les clés, les données personnelles,
+les secrets commerciaux et les informations techniques auxquels elle accède.
+
+9. RÉSILIATION
+
+Toute violation de la présente licence entraîne la fin immédiate de toute
+autorisation éventuellement accordée. La personne ou l’organisation concernée
+doit alors cesser toute utilisation et supprimer toutes les copies du Logiciel,
+sans préjudice des autres recours du titulaire.
+
+10. ABSENCE DE GARANTIE
+
+SAUF ENGAGEMENT ÉCRIT CONTRAIRE, LE LOGICIEL EST FOURNI « EN L’ÉTAT », SANS
+GARANTIE EXPRESSE OU IMPLICITE, NOTAMMENT DE QUALITÉ MARCHANDE, D’ADÉQUATION À
+UN BESOIN PARTICULIER, DE DISPONIBILITÉ OU D’ABSENCE D’ERREURS.
+
+11. LIMITATION DE RESPONSABILITÉ
+
+DANS LA MESURE AUTORISÉE PAR LA LOI APPLICABLE, LE TITULAIRE NE POURRA ÊTRE
+TENU RESPONSABLE DES DOMMAGES DIRECTS OU INDIRECTS RÉSULTANT DE L’UTILISATION,
+DE L’IMPOSSIBILITÉ D’UTILISER, DU DÉPLOIEMENT OU DE LA MODIFICATION NON
+AUTORISÉE DU LOGICIEL.
+
+12. DROIT APPLICABLE
+
+La présente licence est régie par les lois applicables en République
+démocratique du Congo, sous réserve des règles impératives éventuellement
+applicables dans une autre juridiction.
+
+13. DEMANDE D’AUTORISATION
+
+Pour obtenir une autorisation d’utilisation, de déploiement, de modification,
+de distribution ou de commercialisation, contactez directement le titulaire
+des droits et demandez un accord écrit distinct.
+
+FIN DE LA LICENCE

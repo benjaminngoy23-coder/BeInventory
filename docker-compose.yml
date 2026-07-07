@@ -1,0 +1,39 @@
+services:
+  database:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-beinventoryspace}
+      POSTGRES_USER: ${POSTGRES_USER:-beinventoryspace}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Définissez POSTGRES_PASSWORD dans le fichier .env}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-beinventoryspace} -d ${POSTGRES_DB:-beinventoryspace}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-5000}:5000"
+    environment:
+      PORT: 5000
+      SECRET_KEY: ${SECRET_KEY:?Définissez SECRET_KEY dans le fichier .env}
+      ADMIN_NAME: ${ADMIN_NAME:-Administrateur Beinventoryspace}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:?Définissez ADMIN_EMAIL dans le fichier .env}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Définissez ADMIN_PASSWORD dans le fichier .env}
+      ADMIN_SECRET: ${ADMIN_SECRET:?Définissez ADMIN_SECRET dans le fichier .env}
+      RESET_ADMIN_ON_START: ${RESET_ADMIN_ON_START:-false}
+      DATABASE_URL: postgresql://${POSTGRES_USER:-beinventoryspace}:${POSTGRES_PASSWORD}@database:5432/${POSTGRES_DB:-beinventoryspace}
+      SESSION_COOKIE_SECURE: ${SESSION_COOKIE_SECURE:-false}
+    depends_on:
+      database:
+        condition: service_healthy
+
+volumes:
+  postgres_data:
